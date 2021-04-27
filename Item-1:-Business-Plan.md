@@ -14,7 +14,8 @@
     
    3.What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
    
-    1. How can we make our customers' in home life more convenient? 2. What drives us to create new ways of improving the conveniency of our lives at home?
+    1. How can we make our customers' in home life more convenient? 
+    2. What drives us to create new ways of improving the convenience of our lives at home?
     
  **C. External opportunities that exist -
 Here are some ideas you may consider:
