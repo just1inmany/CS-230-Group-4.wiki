@@ -1,4 +1,4 @@
-**A. Core Values - Give core values of company answering questions: How do you want to be thought off? What are the details of the core values of the company?**
+**A. Core Values - Give core values of company answering questions: How do you want to be thought of? What are the details of the core values of the company?**
 
     1.  Our first core value is that our company wants to be seen as an upfront and organized business.
     2.  Our second core value is to strive to to be as user friendly and as convenient to our customers as possible, 
