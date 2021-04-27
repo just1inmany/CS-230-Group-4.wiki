@@ -1,6 +1,6 @@
 **A. Experimentation (to test OKRs of Strategry) - restate your Strategy from the Business Proposal in terms of a series of experiments that the company will perform to test ideas.EXPRESS in DETAIL how you can cheaply create prototype (does not have to be functional...think outside box) to use in your experiments. Tell what TOOLS can you use to create your experiments. Tell how can you involve potential customers in your experiments. These Experiments will implement the measurables to see if you are successfully achieving your goals (OKRs)** 
 
-A. Tablet prototype build for SaefHoem:
+    A. Tablet prototype build for SaefHoem:
         1. Gyroscopes - MP65M GYROSCOPE IC (around $2)
         2. Speaker - A Pair of Loud Speakers for Samsung Galaxy Tab S2 9.7 T815 T810 (SKU: MBRPSS2773) (around $11)
         3. CPU - INTEL AT80584KJ073N Xeon X3363 Quad-core (around $35)
