@@ -1,10 +1,18 @@
 **A.Core Items - Enumerate the core items in your ethics policy and give details of each policy item and its meaning.**
 
-    1. Avoid discrimination and unconscious bias: We will do our best to prevent any form of discrimination whether it be from race, gender, religious beliefs, or income. We will provide equal level of service satisfaction to all our customers. We will be flexible to accommodate the needs of both customers and employees alike.
-    2. Keep everyone's data private: Our products won't keep personal data that aren't beneficial to the customers. Such as their race, religion, or income. We will only keep data that is needed such as names and addresses.
-    3. Provide continuous services to clients: We strive to provide continuous and unbroken service throughout a products lifetime. We don't have planned obsolesces and plan to improve products on a regular basis.
-    4. Be open to positive and negative feedback from customers: Our products will be designed so that customers can have easy access to send us feedbacks or concerns they might have. Whether it be from phone calls or emails. We will uphold our first policy and take every customer's comments seriously and repair any issues our products may have. 
-    5. Provide safe products to our customers: Our products will be design with safety as our top priority. We test our products to make sure it is safe to use and to sell to our customers. In case of an emergency, we will have a recall plan and to make sure that the safety of our customers comes first.
+    1. Avoid discrimination and unconscious bias: We will do our best to prevent any form of discrimination whether it be from race, gender, 
+    religious beliefs, or income. We will provide equal level of service satisfaction to all our customers. We will be flexible to accommodate 
+    the needs of both customers and employees alike.
+    2. Keep everyone's data private: Our products won't keep personal data that aren't beneficial to the customers. Such as their race, 
+    religion, or income. We will only keep data that is needed such as names and addresses.
+    3. Provide continuous services to clients: We strive to provide continuous and unbroken service throughout a products lifetime. 
+    We don't have planned obsolesces and plan to improve products on a regular basis.
+    4. Be open to positive and negative feedback from customers: Our products will be designed so that customers can have easy access 
+    to send us feedbacks or concerns they might have. Whether it be from phone calls or emails. We will uphold our first policy and take 
+    every customer's comments seriously and repair any issues our products may have. 
+    5. Provide safe products to our customers: Our products will be design with safety as our top priority. We test our products to 
+    make sure it is safe to use and to sell to our customers. In case of an emergency, we will have a recall plan and to make sure 
+    that the safety of our customers comes first.
 
 **B.Board - List 3 real people (maybe tech leaders) that you want on your board, a brief bio AND why you choose them for the board.**
 
