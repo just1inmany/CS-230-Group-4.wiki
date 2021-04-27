@@ -43,3 +43,5 @@
     - Calculate how long an average request takes to complete
     - Create a formula establishing how many requests can be completed by one technician in a week
     - Implement this formula to maintain the ratio as our number of clients increases as our company expands
+
+**B. Priorities- Give which experiment/hypothesis you will test first -- as it is a high priority
