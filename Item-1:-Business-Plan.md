@@ -26,10 +26,15 @@ Special conferences, trade meetings where you could present your product/service
 give-aways, hackathons, promotional deals, etc.
 Give REAL ideas not fake ones. Mention real companies and provide links to their homepage. For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments), Special conferences & how they fit with YOUR product/service and give URL**
 
-    1. Social Media: Facebook and Instagram promotions where we can post giveaways including items such as Roombas, vacuums, or appliances like microwaves or refrigerators.
-    2. Co-Marketing: Opportunities exist to co-market our product with home insurance providers such as State Farm, Progressive, and Geico. (https://www.statefarm.com/, https://www.progressive.com/, https://www.geico.com/)
-    3. Funding: A possible funder would be Google since they invested $450 million in ADT which is similar to the product that our company would be selling. (https://news.adt.com/news-releases/news-release-details/adt-announces-closing-450-million-investment-google#:~:text=BOCA%20RATON%2C%20Fla.%20%2C%20Sept,GLOBE%20NEWSWIRE)%20%2D%2D%20ADT%20Inc.). 
-    4. Collaboration: Co-development with other companies such as Google to link our product with their software producing enhanced home safety and convenience.
+    1. Social Media: Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
+    vacuums, or appliances like microwaves or refrigerators.
+    2. Co-Marketing: Opportunities exist to co-market our product with home insurance providers such as State Farm, 
+    Progressive, and Geico. (https://www.statefarm.com/, https://www.progressive.com/, https://www.geico.com/)
+    3. Funding: A possible funder would be Google since they invested $450 million in ADT which is similar to the 
+    product that our company would be selling. (https://news.adt.com/news-releases/news-release-details/adt-announces-
+    closing-450-million-investment-google#:~:text=BOCA%20RATON%2C%20Fla.%20%2C%20Sept,GLOBE%20NEWSWIRE)%20%2D%2D%20ADT%20Inc.). 
+    4. Collaboration: Co-development with other companies such as Google to link our product with their software producing 
+    enhanced home safety and convenience.
 
 **D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it relates to the formation of this startup tech company. Read this for more detailed discussion and example.** 
     
