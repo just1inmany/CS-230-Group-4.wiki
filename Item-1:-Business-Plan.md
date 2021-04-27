@@ -12,7 +12,7 @@
       
     This idea came from the need of wanting a more comfortable life within our own home. 
     
-   3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
+   3.What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
    
     1. How can we make our customers' in home life more convenient? 2. What drives us to create new ways of improving the conveniency of our lives at home?
     
@@ -31,10 +31,11 @@ Give REAL ideas not fake ones. Mention real companies and provide links to their
     4. Collaboration: Co-development with other companies such as Google to link our product with their software producing enhanced home safety and convenience.
 
 **D. Teams - Give a picture and a biography for each person in the leadership of your company (which are your groupmates) and discuss their strengths as it relates to the formation of this startup tech company. Read this for more detailed discussion and example.** 
-    1. Alex Leyva's Bio: https://docs.google.com/document/d/1G3y_h1Xte7LXOKEWDKBwTG7GgOAk11MuB_4hM8QKLWo/edit?usp=sharing
-    2. Alexander Larsen's Bio: https://docs.google.com/document/d/1SHs3uC4YOm6nLsKOj1LR-ZJr2EO9OUtCwzWhvvBbGS0/edit?usp=sharing
-    3. Vinh Tran's Bio: https://docs.google.com/document/d/1j7rXMutghk6lNAiXcfAo5nFOJOHdt1ch04ugCx0RNMM/edit?usp=sharing
-    4. Hector Martinez's Bio: https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/edit?usp=sharing
+    
+***Alex Leyva's Bio***: https://docs.google.com/document/d/1G3y_h1Xte7LXOKEWDKBwTG7GgOAk11MuB_4hM8QKLWo/edit?usp=sharing
+***Alexander Larsen's Bio***: https://docs.google.com/document/d/1SHs3uC4YOm6nLsKOj1LR-ZJr2EO9OUtCwzWhvvBbGS0/edit?usp=sharing
+***Vinh Tran's Bio***: https://docs.google.com/document/d/1j7rXMutghk6lNAiXcfAo5nFOJOHdt1ch04ugCx0RNMM/edit?usp=sharing
+***Hector Martinez's Bio***: https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/edit?usp=sharing
 
 **E. Strategy: For the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startup's potential for the future.**
 
