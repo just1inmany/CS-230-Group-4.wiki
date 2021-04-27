@@ -63,6 +63,6 @@ https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/
             - Maintain an average 100 support request to 1 support technician ratio
             - Implement a customer service software
             - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
-**F. Slogan** Possible Slogans: 
+**F. Slogan** : 
 
         1. SaefHoam: An allegiance to convenience
