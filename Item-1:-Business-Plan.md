@@ -34,6 +34,8 @@ Give REAL ideas not fake ones. Mention real companies and provide links to their
     1. Alex Leyva's Bio: https://docs.google.com/document/d/1G3y_h1Xte7LXOKEWDKBwTG7GgOAk11MuB_4hM8QKLWo/edit?usp=sharing
     2. Alexander Larsen's Bio: https://docs.google.com/document/d/1SHs3uC4YOm6nLsKOj1LR-ZJr2EO9OUtCwzWhvvBbGS0/edit?usp=sharing
     3. Vinh Tran's Bio: https://docs.google.com/document/d/1j7rXMutghk6lNAiXcfAo5nFOJOHdt1ch04ugCx0RNMM/edit?usp=sharing
+    4. Hector Martinez's Bio: https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/edit?usp=sharing
+
 **E. Strategy: For the next 3 to 5 years. In addition, please share at least one case study of the closest potential competitor and what you learned from it in terms of maximizing the startup's potential for the future.**
 
     A. Case Study on Closest Potential Competitor:
