@@ -62,4 +62,4 @@ Give REAL ideas not fake ones. Mention real companies and provide links to their
             - Implement a customer service software
             - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
 **F. Slogan** Possible Slogans: 
-"A smart man has a saef (smart?) home" ... "Bringing security and convenience to your home" ... "SaefHoam: An allegiance to convenience"
+        1. SaefHoam: An allegiance to convenience
