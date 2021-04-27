@@ -21,7 +21,8 @@
     - With each post, it reflects our brand's identity and values.
     - It is something new, fresh, and interesting, which could make our brand stand out.
     - For Instagram, we can use eye-pleasing photos as well as our devices.
-    - For Facebook, we use photos and videos showing off our devices as well as post some tips on ways to improve you home security.
+    - For Facebook, we use photos and videos showing off our devices as well as post some tips on ways to improve you home 
+      security.
     - For Twitter, we can start using hashtags to start a trend or also jump on different trends so the brand stays relevant.
     
     Experiment 2: Revenue Growth
