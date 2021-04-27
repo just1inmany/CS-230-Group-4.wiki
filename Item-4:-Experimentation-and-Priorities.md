@@ -28,6 +28,7 @@
     -Record prior quarterly sales and revenue
     -Create a 10% discount event on products to boost client base
     -Record changes in revenue and clientele count
+    -Survey new customers on whether the sale price event made a large difference in their purchase decision
     
     Experiment 3: Customer Satisfaction
     - We will ask our customer's if they consent to participate in our experiment
