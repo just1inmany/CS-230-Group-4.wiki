@@ -46,5 +46,6 @@
     - Implement this formula to maintain the ratio as our number of clients increases as our company expands
 
 **B. Priorities - Give which experiment/hypothesis you will test first -- as it is a high priority**
+
     - Our first priority will be to focus on our social media presence. As a new company, exposure on the internet is of utmost importance to grow our 
       business. 
