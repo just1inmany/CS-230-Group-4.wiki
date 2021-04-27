@@ -2,7 +2,7 @@
 
     1.  Our first core value is that our company wants to be seen as an upfront and organized business.
     2.  Our second core value is to strive to to be as user friendly and as convenient to our customers as possible, 
-we don't want them to struggle with our product.
+    we don't want them to struggle with our product.
     3.  Our third core value is to ensure the privacy and security of our customers when using our product. 
 **B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear?**
 
