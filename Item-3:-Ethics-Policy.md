@@ -4,7 +4,7 @@
     from race, gender, religious beliefs, or income. We will provide an equal level of service satisfaction to all our
     customers. We will be flexible to accommodate the needs of both customers and employees alike.
     2. Keep everyone's data private: Our products won't keep personal data that aren't beneficial to the customers. Such 
-    as their race, religion, or income. We will only keep data that is needed such as names and addresses they add themselves
+    as their race, religion, or income. We will only keep data that is needed such as names and addresses users add themselves
     to their accounts.
     3. Provide continuous services to clients: We strive to provide continuous and unbroken service throughout our 
     product's lifetime. We will not engineer planned obsolescence into our products and plan to update existing products 
