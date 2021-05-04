@@ -8,7 +8,7 @@
     3. Provide continuous services to clients: We strive to provide continuous and unbroken service throughout our 
     product's lifetime. We will not engineer planned obsolescence into our products and plan to update existing products 
     with security updates on a regular basis. Existing products will be designed and programmed to function at their best
-    for as long as possible to uphold the trust of our customers.
+    for as long as possible to uphold the trust of our customers who install our products in their home.
     4. Be open to positive and negative feedback from customers: Our products will be designed so that customers 
     can have easy access to send us feedback or concerns they might have. Whether it be from phone calls or emails. 
     We will uphold our first policy and take every customer's comments seriously and repair any issues our products 
