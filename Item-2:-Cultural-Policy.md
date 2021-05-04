@@ -1,6 +1,6 @@
 **A. Core Values - Give core values of company answering questions: How do you want to be thought of? What are the details of the core values of the company?**
 
-    1.  Our first core value is that our company wants to be seen a professional and organized business.
+    1.  We want our company to be thought of as a professional and organized business. 
     2.  Our second core value is to strive to to be as user friendly and as convenient to our customers as possible, as customer satisfaction is a high priority. 
     3.  Our third core value is to ensure the privacy and security of our customers when using our product. 
 **B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear?**
