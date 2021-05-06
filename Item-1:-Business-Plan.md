@@ -74,4 +74,4 @@ https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/
             - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
 ## F. Slogan  
 
-        1. SaefHoam: An allegiance to convenience
+       SaefHoam: An allegiance to convenience
