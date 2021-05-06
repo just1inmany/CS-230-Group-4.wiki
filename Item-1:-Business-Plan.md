@@ -80,6 +80,7 @@ When observing the products on the market, the closest potential competitors tha
 - Maintain an average 100 support request to 1 support technician ratio
 - Implement a customer service software
 - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
+
 ## F. Slogan  
 
-       SaefHoam: An allegiance to convenience
+SaefHoam: An allegiance to convenience
