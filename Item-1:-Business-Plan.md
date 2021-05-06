@@ -1,21 +1,21 @@
 ## A. Company Name
     
-    SaefHoam
+SaefHoam
     
 ## B. Long-Term Vision Statement
    
    #### 1. What are the goals?
     
-    Our company's goal is to find new ways to provide convenience for our customers' homes 
+Our company's goal is to find new ways to provide convenience for our customers' homes 
    
    #### 2. Where did your idea come from (a class, a job, a need)?
       
-    This idea came from the need of wanting a more comfortable life within our own home. 
+This idea came from the need of wanting a more comfortable life within our own home. 
     
    #### 3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices.
    
-    1. How can we make our customers' in home life more convenient? 
-    2. What drives us to create new ways of improving the convenience of our lives at home?
+1. How can we make our customers' in home life more convenient? 
+2. What drives us to create new ways of improving the convenience of our lives at home?
     
  ## C. External opportunities that exist
 
@@ -56,19 +56,19 @@ When observing the products on the market, the closest potential competitors tha
     from their success to maximize our own. From the Echo, we learned to stay committed to broadening our product's features, 
     while also maintaining functionality of the simple features like the Nest has done. 
 #### B. OKRs:
-        1. Increase SaefHoam's internet presence:
+1. Increase SaefHoam's internet presence:
             - Gain 10,000 followers on Twitter
             - Gain 5,000 followers on Instagram
             - Gain 1,000 followers on Facebook
-        2. Achieve record semi-annual revenue growth:
+ 2. Achieve record semi-annual revenue growth:
             - Earn $50k in additional revenue next quarter
             - gain 100 new clients in Q1
             - Reduce customer turnover by 5% over the next year
-        3. Achieve 90% customer satisfaction: during the initial product launch quarter
+3. Achieve 90% customer satisfaction: during the initial product launch quarter
             - Collect feedback from at least 50% of customers 1 month after sale
             - Keep main webpage uptime by 5%
             - Work with at least 50% of those who left a less than satisfactory feedback to see how we can improve
-        4. Keep Average request response under 2 days
+4. Keep Average request response under 2 days
             - Maintain an average 100 support request to 1 support technician ratio
             - Implement a customer service software
             - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
