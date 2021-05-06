@@ -61,22 +61,22 @@ When observing the products on the market, the closest potential competitors tha
     while also maintaining functionality of the simple features like the Nest has done. 
 
 #### B. OKRs:
-1. Increase SaefHoam's internet presence:
+**1. Increase SaefHoam's internet presence:**
 - Gain 10,000 followers on Twitter
-            - Gain 5,000 followers on Instagram
-            - Gain 1,000 followers on Facebook
+- Gain 5,000 followers on Instagram
+- Gain 1,000 followers on Facebook
  2. Achieve record semi-annual revenue growth:
-            - Earn $50k in additional revenue next quarter
-            - gain 100 new clients in Q1
-            - Reduce customer turnover by 5% over the next year
+- Earn $50k in additional revenue next quarter
+- gain 100 new clients in Q1
+- Reduce customer turnover by 5% over the next year
 3. Achieve 90% customer satisfaction: during the initial product launch quarter
-            - Collect feedback from at least 50% of customers 1 month after sale
-            - Keep main webpage uptime by 5%
-            - Work with at least 50% of those who left a less than satisfactory feedback to see how we can improve
+- Collect feedback from at least 50% of customers 1 month after sale
+- Keep main webpage uptime by 5%
+- Work with at least 50% of those who left a less than satisfactory feedback to see how we can improve
 4. Keep Average request response under 2 days
-            - Maintain an average 100 support request to 1 support technician ratio
-            - Implement a customer service software
-            - Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
+- Maintain an average 100 support request to 1 support technician ratio
+- Implement a customer service software
+- Use and shortcuts when responding to emails, categorize and prioritize the emails you receive.
 ## F. Slogan  
 
        SaefHoam: An allegiance to convenience
