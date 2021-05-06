@@ -19,9 +19,9 @@
     
  ## C. External opportunities that exist
 
-    1. Social Media: Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
+    **Social Media:** Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
     vacuums, or appliances like microwaves or refrigerators.
-    2. Co-Marketing: Opportunities exist to co-market our product with home insurance providers such as State Farm, 
+    2. **Co-Marketing:** Opportunities exist to co-market our product with home insurance providers such as State Farm, 
     Progressive, and Geico. (https://www.statefarm.com/, https://www.progressive.com/, https://www.geico.com/)
     3. Funding: A possible funder would be Google since they invested $450 million in ADT which is similar to the 
     product that our company would be selling. (https://news.adt.com/news-releases/news-release-details/adt-announces-
