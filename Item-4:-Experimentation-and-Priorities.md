@@ -47,5 +47,5 @@
 
 ## B. Priorities - Give which experiment/hypothesis you will test first -- as it is a high priority**
 
-A. Our first priority will be to focus on our social media presence. As a new company, exposure on the 
+Our first priority will be to focus on our social media presence. As a new company, exposure on the 
     internet is of utmost importance to grow our business. 
