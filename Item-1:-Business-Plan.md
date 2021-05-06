@@ -19,7 +19,7 @@
     
  ## C. External opportunities that exist
 
-    **Social Media** Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
+**Social Media** Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
     vacuums, or appliances like microwaves or refrigerators.
     2. **Co-Marketing:** Opportunities exist to co-market our product with home insurance providers such as State Farm, 
     Progressive, and Geico. (https://www.statefarm.com/, https://www.progressive.com/, https://www.geico.com/)
