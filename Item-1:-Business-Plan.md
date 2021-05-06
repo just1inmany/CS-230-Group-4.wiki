@@ -12,19 +12,12 @@
       
     This idea came from the need of wanting a more comfortable life within our own home. 
     
-   3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices. These should be essential questions that serve as touchstones to direct your companies efforts. For instance, how can the startup have impact? What engages our passions?
+   3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices.
    
     1. How can we make our customers' in home life more convenient? 
     2. What drives us to create new ways of improving the convenience of our lives at home?
     
  **C. External opportunities that exist -
-Here are some ideas you may consider:
-Opportunities like co-marketing (i.e. how your new headphones work great with Nike shoes for a great workout)
-Funding opportunities you found (through government, VCs, Angel investors, etc.), 
-Co-development possibilities with other companies  (maybe you can make a Nike version of your headphones)
-Special conferences, trade meetings where you could present your product/service,
-give-aways, hackathons, promotional deals, etc.
-Give REAL ideas not fake ones. Mention real companies and provide links to their homepage. For venture capital (VC) give websites and discuss why THAT VC would be interested in YOUR startup (they specialize in human computing and your headphones would fit the profile of there past investments), Special conferences & how they fit with YOUR product/service and give URL**
 
     1. Social Media: Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
     vacuums, or appliances like microwaves or refrigerators.
