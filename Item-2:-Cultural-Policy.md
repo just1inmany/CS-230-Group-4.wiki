@@ -1,10 +1,10 @@
 ## A. Core Values
 
-1.  As a company, we would like to be thought of as an organization that is professional and organized. 
+**1. Our first core value** as a company, we would like to be thought of as an organization that is professional and organized. 
 
-2.  Our second core value is to strive to to be as user friendly and as convenient to our customers as possible, as customer satisfaction is a high priority. We will strive to innovate our products to the fullest extent.
+**2. Our second core value** is to strive to to be as user friendly and as convenient to our customers as possible, as customer satisfaction is a high priority. We will strive to innovate our products to the fullest extent.
 
-3.  Our third core value is to ensure the privacy and security of our customers when using our product. We will handle our user's data responsibly and ethically.
+**3. Our third core value** is to ensure the privacy and security of our customers when using our product. We will handle our user's data responsibly and ethically.
 
 ## B. Motivation
 
