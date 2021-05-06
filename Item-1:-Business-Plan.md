@@ -1,6 +1,7 @@
 ## A. Company Name
     
 SaefHoam
+
     
 ## B. Long-Term Vision Statement
    
@@ -16,6 +17,7 @@ This idea came from the need of wanting a more comfortable life within our own h
    
 * How can we make our customers' in home life more convenient? 
 * What drives us to create new ways of improving the convenience of our lives at home?
+
     
  ## C. External opportunities that exist
 
@@ -32,6 +34,7 @@ This idea came from the need of wanting a more comfortable life within our own h
 **Collaboration:** Co-development with other companies such as Google to link our product with their software producing 
     enhanced home safety and convenience.
 
+
 ## D. Teams 
     
 ***Alex Leyva's Bio***: 
@@ -46,6 +49,7 @@ https://docs.google.com/document/d/1j7rXMutghk6lNAiXcfAo5nFOJOHdt1ch04ugCx0RNMM/
 ***Hector Martinez's Bio***: 
 https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/edit?usp=sharing
 
+
 ## E. Strategy
 
 #### A. Case Study on Closest Potential Competitor:
@@ -55,9 +59,10 @@ When observing the products on the market, the closest potential competitors tha
     basics like setting alarms and timers. Both products have been successful and we will aim to use what we have observed 
     from their success to maximize our own. From the Echo, we learned to stay committed to broadening our product's features, 
     while also maintaining functionality of the simple features like the Nest has done. 
+
 #### B. OKRs:
 1. Increase SaefHoam's internet presence:
-            - Gain 10,000 followers on Twitter
+- Gain 10,000 followers on Twitter
             - Gain 5,000 followers on Instagram
             - Gain 1,000 followers on Facebook
  2. Achieve record semi-annual revenue growth:
