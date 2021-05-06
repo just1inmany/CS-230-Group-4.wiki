@@ -48,14 +48,14 @@ https://docs.google.com/document/d/1sj4PubUJsmGcWw7dn-x1gf7hkqUHPSwW4B41cIoqny0/
 
 ## E. Strategy
 
-    #### A. Case Study on Closest Potential Competitor:
+#### A. Case Study on Closest Potential Competitor:
     When observing the products on the market, the closest potential competitors that we have would be the Amazon Echo and 
     the Google Nest. The Echo can answer questions, research the internet, command smart home devices and stream music. On 
     the other hand, the Google Nest can similarly connect your smart home and network systems while additionally doing the 
     basics like setting alarms and timers. Both products have been successful and we will aim to use what we have observed 
     from their success to maximize our own. From the Echo, we learned to stay committed to broadening our product's features, 
     while also maintaining functionality of the simple features like the Nest has done. 
-    #### B. OKRs:
+#### B. OKRs:
         1. Increase SaefHoam's internet presence:
             - Gain 10,000 followers on Twitter
             - Gain 5,000 followers on Instagram
