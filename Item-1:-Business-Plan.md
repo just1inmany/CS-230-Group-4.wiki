@@ -4,7 +4,7 @@
     
 ## B. Long-Term Vision Statement
    
-   1. What are the goals?
+   #### 1. What are the goals?
     
     Our company's goal is to find new ways to provide convenience for our customers' homes 
    
