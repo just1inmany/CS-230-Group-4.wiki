@@ -19,17 +19,20 @@
 
 ## B. Board
 
-**1. Robert Herjavec** is one of the most recognizable business leaders in North America. As an entrepreneur, Robert has 
+#### Robert Herjavec 
+is one of the most recognizable business leaders in North America. As an entrepreneur, Robert has 
     built and sold many IT companies. Today, Herjavec Group, one of North America's fastest growing tech companies, is 
     recognized as a global cybersecurity operations leader in a variety of areas, the most applicable to our product 
     being security services. Not only would Robert's expertise in both the tech and security industries be important, 
     but his connections within each field would prove invaluable for growing our company.
-**2. Mikko Hyppönen** - with one of his quotes being “Whenever an appliance is described as being smart, it’s vulnerable.” 
+#### Mikko Hyppönen
+with one of his quotes being “Whenever an appliance is described as being smart, it’s vulnerable.” 
     Mikko is a chief researcher at F- Secure which is a cyber security company. What makes us want Mikko as a board member 
     is that he is aware of how smart tech can affect our customers. In addition with his experience, he can guide us 
     towards a direction where we can make our products as ethically secure as possible without breaching the privacy of 
     our customers. 
-**3. Jason Johnson** is the CEO and co-founder of August, the home automation company behind the August Smart Lock which 
+#### 3. Jason Johnson 
+is the CEO and co-founder of August, the home automation company behind the August Smart Lock which 
     is based in San Francisco. Prior to August, he co-founded mobile security software company AirCover and ebook software 
     startup BookShout!. He also previously served as vice president of Dolby Laboratories, vice president of Global IP 
     Solutions and was the co-founder and CEO of InterQuest. He would be a great choice because he is really experienced 
