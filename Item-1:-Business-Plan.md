@@ -1,6 +1,6 @@
-## A. Company Name of Fictitious Company (make it a name you would like -- treat this like a real startup). Remember this must be a tech company.
+## A. Company Name
     
-    1. SaefHoam
+     SaefHoam
     
 ## B. Long-Term Vision Statement
    
