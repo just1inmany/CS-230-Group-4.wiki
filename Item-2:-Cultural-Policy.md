@@ -6,6 +6,7 @@
 **B. Motivation - Give an understanding of the desired company culture by answering: What do you love? What do you fear?**
 
 Our company wants to create an open and friendly work environment where we respect each other's time and ideas. Ultimately, establishing and maintaining a safe workspace. Our fear is having a business culture in which no one is comfortable being or expressing themselves. We do not want to be seen as a company that takes advantage of our employees, nor do we wish to become stagnant and stop innovating and improving our products. 
+
 **C. Summary - Summary in 6 words or less the company's culture**
 
     1. Friendly environment
