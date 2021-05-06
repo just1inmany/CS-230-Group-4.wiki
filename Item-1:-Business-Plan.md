@@ -17,7 +17,7 @@
     1. How can we make our customers' in home life more convenient? 
     2. What drives us to create new ways of improving the convenience of our lives at home?
     
- ##C. External opportunities that exist
+ ## C. External opportunities that exist
 
     1. Social Media: Facebook and Instagram promotions where we can post giveaways including items such as Roombas, 
     vacuums, or appliances like microwaves or refrigerators.
