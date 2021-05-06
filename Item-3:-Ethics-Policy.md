@@ -31,7 +31,7 @@ with one of his quotes being “Whenever an appliance is described as being smar
     is that he is aware of how smart tech can affect our customers. In addition with his experience, he can guide us 
     towards a direction where we can make our products as ethically secure as possible without breaching the privacy of 
     our customers. 
-#### 3. Jason Johnson 
+#### Jason Johnson 
 is the CEO and co-founder of August, the home automation company behind the August Smart Lock which 
     is based in San Francisco. Prior to August, he co-founded mobile security software company AirCover and ebook software 
     startup BookShout!. He also previously served as vice president of Dolby Laboratories, vice president of Global IP 
