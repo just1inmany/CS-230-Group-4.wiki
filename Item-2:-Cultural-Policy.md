@@ -9,10 +9,9 @@ Our company wants to create an open and friendly work environment where we respe
 
 **C. Summary - Summary in 6 words or less the company's culture**
 
-
-    1. Friendly environment
-    2. Innovative
-    3. Reliable
-    4. Open-minded
-    5. Responsible
-    6. Dedicated
+1. Friendly environment
+2. Innovative
+3. Reliable
+4. Open-minded
+5. Responsible
+6. Dedicated
