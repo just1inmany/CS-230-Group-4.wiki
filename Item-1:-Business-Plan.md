@@ -14,8 +14,8 @@ This idea came from the need of wanting a more comfortable life within our own h
     
    #### 3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices.
    
-1. How can we make our customers' in home life more convenient? 
-2. What drives us to create new ways of improving the convenience of our lives at home?
+* How can we make our customers' in home life more convenient? 
+* What drives us to create new ways of improving the convenience of our lives at home?
     
  ## C. External opportunities that exist
 
