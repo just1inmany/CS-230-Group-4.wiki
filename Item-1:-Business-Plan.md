@@ -8,11 +8,11 @@
     
     Our company's goal is to find new ways to provide convenience for our customers' homes 
    
-   2. Where did your idea come from (a class, a job, a need)?
+   #### 2. Where did your idea come from (a class, a job, a need)?
       
     This idea came from the need of wanting a more comfortable life within our own home. 
     
-   3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices.
+   #### 3. What is the purpose, values and mission? List 2 or 3 key questions that will guide the startup's choices.
    
     1. How can we make our customers' in home life more convenient? 
     2. What drives us to create new ways of improving the convenience of our lives at home?
